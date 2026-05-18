@@ -1,1 +1,1 @@
-Welcome to the finance-tracker-public wiki!
+# Веб приложение «Трекер финансов»
